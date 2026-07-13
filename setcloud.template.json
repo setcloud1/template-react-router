@@ -1,0 +1,13 @@
+{
+  "$schema": "https://setcloud.com/schemas/template-v1.json",
+  "name": "React Router App",
+  "description": "Full-stack React Router 7 and Vite application with server rendering.",
+  "language": "TypeScript",
+  "framework": "React Router 7 + Vite",
+  "runtime": "container",
+  "deploymentType": "service",
+  "buildCommand": "npm run build",
+  "outputDirectory": null,
+  "healthCheckPath": "/health",
+  "docs": "https://setcloud.com/docs/deployments/template-react-router"
+}
